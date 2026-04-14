@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photopedia Redirecting...</title>
+</head>
+<body>
+    <p>Mengembalikan Anda ke aplikasi Photopedia...</p>
+    <script>
+        const queryString = window.location.search;
+        window.location.replace("photopedia://auth" + queryString);
+    </script>
+</body>
+</html>
